@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="HandheldFriendly" content="true" />
+  <meta name="MobileOptimized" content="width" />
+  <link rel="alternate" type="text/vnd.wap.wml" href="index.wml" title="WAP 1.1 WML Deck" />
   <title>Siemens C10 — Bare-Metal Capability Micro-Kernel Rust OS</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -68,10 +71,10 @@
         <table>
           <thead><tr><th>Task ID</th><th>Server</th><th>Capabilities</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td><code>display_3x12</code></td><td><code>DISPLAY | KEYPAD</code></td></tr>
-            <tr><td>2</td><td><code>telephony_gsm900</code></td><td><code>MODEM | BUZZER | FS</code></td></tr>
-            <tr><td>3</td><td><code>sms_multitap</code></td><td><code>MODEM | FS</code></td></tr>
-            <tr><td>4</td><td><code>pmu_c10fs</code></td><td><code>PMU | FLASH | SERIAL | FS</code></td></tr>
+            <tr><td data-label="Task ID">1</td><td data-label="Server"><code>display_3x12</code></td><td data-label="Capabilities"><code>DISPLAY | KEYPAD</code></td></tr>
+            <tr><td data-label="Task ID">2</td><td data-label="Server"><code>telephony_gsm900</code></td><td data-label="Capabilities"><code>MODEM | BUZZER | FS</code></td></tr>
+            <tr><td data-label="Task ID">3</td><td data-label="Server"><code>sms_multitap</code></td><td data-label="Capabilities"><code>MODEM | FS</code></td></tr>
+            <tr><td data-label="Task ID">4</td><td data-label="Server"><code>pmu_c10fs</code></td><td data-label="Capabilities"><code>PMU | FLASH | SERIAL | FS</code></td></tr>
           </tbody>
         </table>
       </div>
@@ -86,7 +89,7 @@
             <li><strong>Measured SLOC:</strong> 3,103 (3.1030 KSLOC)</li>
             <li><strong>Loaded Rate:</strong> $11,257.20 / PM (152 hrs / PM)</li>
             <li><strong>Nominal Cost:</strong> $114,971 USD (10.21 PM)</li>
-            <li><strong>AI-Tools Cost:</strong> $20,224 USD (1.80 PM)</li>
+            <li><strong>Classical Cost:</strong> $49,063 USD (4.36 PM)</li>
           </ul>
         </div>
         <div class="card">
@@ -100,11 +103,10 @@
         <table>
           <thead><tr><th>Model</th><th>Effort (PM)</th><th>Hours (@152h)</th><th>Schedule (mo)</th><th>Est. Cost (USD)</th></tr></thead>
           <tbody>
-            <tr><td>Basic COCOMO 81 — Organic</td><td>7.88</td><td>1,197.9</td><td>5.48</td><td><strong>$88,718</strong></td></tr>
-            <tr><td>Basic COCOMO 81 — Semi-Detached</td><td>10.66</td><td>1,620.9</td><td>5.72</td><td><strong>$120,046</strong></td></tr>
-            <tr><td>COCOMO II.2000 — Nominal</td><td>10.21</td><td>1,552.4</td><td>7.68</td><td><strong>$114,971</strong></td></tr>
-            <tr><td>COCOMO II.2000 — Classical Calibrated</td><td>4.36</td><td>662.5</td><td>5.73</td><td><strong>$49,063</strong></td></tr>
-            <tr><td>COCOMO II.2000 — AI-Tools Calibrated</td><td>1.80</td><td>273.1</td><td>4.35</td><td><strong>$20,224</strong></td></tr>
+            <tr><td data-label="Model">Basic COCOMO 81 — Organic</td><td data-label="Effort (PM)">7.88</td><td data-label="Hours (@152h)">1,197.9</td><td data-label="Schedule (mo)">5.48</td><td data-label="Est. Cost (USD)"><strong>$88,718</strong></td></tr>
+            <tr><td data-label="Model">Basic COCOMO 81 — Semi-Detached</td><td data-label="Effort (PM)">10.66</td><td data-label="Hours (@152h)">1,620.9</td><td data-label="Schedule (mo)">5.72</td><td data-label="Est. Cost (USD)"><strong>$120,046</strong></td></tr>
+            <tr><td data-label="Model">COCOMO II.2000 — Nominal</td><td data-label="Effort (PM)">10.21</td><td data-label="Hours (@152h)">1,552.4</td><td data-label="Schedule (mo)">7.68</td><td data-label="Est. Cost (USD)"><strong>$114,971</strong></td></tr>
+            <tr><td data-label="Model">COCOMO II.2000 — Classical Calibrated</td><td data-label="Effort (PM)">4.36</td><td data-label="Hours (@152h)">662.5</td><td data-label="Schedule (mo)">5.73</td><td data-label="Est. Cost (USD)"><strong>$49,063</strong></td></tr>
           </tbody>
         </table>
       </div>
