@@ -1,0 +1,14 @@
+[package]
+name = "c10-kernel"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+description = "Freestanding microkernel, scheduler, monotonic timer, and C10Fs flash store for Siemens C10"
+
+[lib]
+name = "c10_kernel"
+path = "src/lib.rs"
+
+[dependencies]
+c10-arch = { path = "../c10-arch" }
+c10-drivers = { path = "../c10-drivers" }

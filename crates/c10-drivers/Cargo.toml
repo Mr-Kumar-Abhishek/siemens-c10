@@ -1,0 +1,13 @@
+[package]
+name = "c10-drivers"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+description = "Hardware drivers for the Siemens C10 (3x12 alphanumeric LCD, GSM 900, 512KB flash, Ni-MH 700mAh PMU)"
+
+[lib]
+name = "c10_drivers"
+path = "src/lib.rs"
+
+[dependencies]
+c10-arch = { path = "../c10-arch" }

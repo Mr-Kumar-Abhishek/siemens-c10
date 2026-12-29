@@ -1,0 +1,17 @@
+[workspace]
+members = [
+    "crates/c10-arch",
+    "crates/c10-drivers",
+    "crates/c10-kernel",
+    "crates/c10-os",
+    "crates/c10-sim",
+    "crates/c10-wasm",
+]
+resolver = "2"
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = false

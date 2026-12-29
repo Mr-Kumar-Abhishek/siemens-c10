@@ -1,0 +1,20 @@
+[package]
+name = "c10-os"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+description = "Freestanding #![no_std] #![no_main] operating system firmware for the 1998 Siemens C10"
+
+[lib]
+name = "c10_os"
+path = "src/lib.rs"
+
+[[bin]]
+name = "c10-os"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+c10-arch = { path = "../c10-arch" }
+c10-drivers = { path = "../c10-drivers" }
+c10-kernel = { path = "../c10-kernel" }
