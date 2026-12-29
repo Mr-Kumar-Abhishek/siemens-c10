@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["SIEMENS_C10_INFO"],"fn":["disable_irqs","enable_irqs","wait_for_interrupt"],"struct":["SiemensC10PlatformInfo"]};
