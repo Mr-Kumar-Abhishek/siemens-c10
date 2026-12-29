@@ -29,20 +29,3 @@ dependencies = [
  "c10-drivers",
  "c10-kernel",
 ]
-
-[[package]]
-name = "c10-sim"
-version = "0.1.0"
-dependencies = [
- "c10-drivers",
- "c10-kernel",
- "c10-os",
-]
-
-[[package]]
-name = "c10-wasm"
-version = "0.1.0"
-dependencies = [
- "c10-drivers",
- "c10-os",
-]

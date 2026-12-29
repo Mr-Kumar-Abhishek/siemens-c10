@@ -4,8 +4,6 @@ members = [
     "crates/c10-drivers",
     "crates/c10-kernel",
     "crates/c10-os",
-    "crates/c10-sim",
-    "crates/c10-wasm",
 ]
 resolver = "2"
 
